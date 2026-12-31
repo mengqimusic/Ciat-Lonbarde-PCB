@@ -15,7 +15,7 @@ You can use these files at your own risk.
 | DogVoice *(Dogslit)* | [`DogVoice.zip`](DogVoice.zip) | [`Dogslit BOM from Internet.txt`](Dogslit%20BOM%20from%20Internet.txt) | — |
 | Gerassic Organ | [`Gerassic Organ.zip`](Gerassic%20Organ.zip) | — | — |
 | Grassi | [`Grassi 2016.zip`](Grassi%202016.zip) | [`Grassi BOM.pdf`](Grassi%20BOM.pdf) | — |
-| Rollz-5 | [`Rollz-5/Rollz-5.zip`](Rollz-5/Rollz-5.zip) | [`Rollz-5 BOM.xlsx`](Rollz-5/Rollz-5%20BOM.xlsx) · [`Rollz-5 BOM.png`](Rollz-5/Rollz-5%20BOM.png) | [`Rollz-5 Faceplate Hole.pdf`](Rollz-5/Rollz-5%20Faceplate%20Hole.pdf) |
+| [Rollz-5](Rollz-5/) | [`Rollz-5.zip`](Rollz-5/Rollz-5.zip) | [`Rollz-5 BOM.xlsx`](Rollz-5/Rollz-5%20BOM.xlsx) · [`Rollz-5 BOM.png`](Rollz-5/Rollz-5%20BOM.png) | [`Rollz-5 Faceplate Hole.pdf`](Rollz-5/Rollz-5%20Faceplate%20Hole.pdf) |
 
 ![APCS Portable](https://github.com/mengqimusic/Ciat-Lonbarde-PCB/assets/4593629/084d344f-21ff-4621-983c-2e3615917698)
 ![Grassi](https://github.com/mengqimusic/Ciat-Lonbarde-PCB/assets/4593629/f04c6db0-7d2f-4f25-abf7-480ec806653f)
