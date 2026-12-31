@@ -2,7 +2,7 @@
 
 Ciat-Lonbarde PCBs by Meng Qi.
 
-These circuits were designed by [Peter Blasser](https://ciat-lonbarde.net).
+These circuits were designed by [Peter Blasser](https://petermopar.blogspot.com).
 
 You can use these files at your own risk.
 
